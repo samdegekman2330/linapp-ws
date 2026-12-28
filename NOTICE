@@ -1,0 +1,26 @@
+LinApp-WS
+Copyright (C) 2026 the LinApp-WS contributors
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. See LICENSE for the full text.
+
+This product is an unofficial client. It is not affiliated with,
+endorsed by, or sponsored by WhatsApp LLC or Meta Platforms, Inc.
+WhatsApp is a trademark of Meta Platforms, Inc. It was built with the
+help of Muse (Meta AI); that does not imply any affiliation or
+endorsement by Meta.
+
+Third-party components and their licenses are listed in
+third_party/THIRD_PARTY.md. In particular:
+
+- github.com/polymorfa/hypermeow — MPL-2.0 (whatsmeow fork), with
+  MIT-licensed additions.
+  MPL-2.0 text: third_party/LICENSE-MPL-2.0-hypermeow.txt
+- github.com/purpshell/meowcaller — MIT.
+  Text: third_party/LICENSE-MIT-meowcaller.txt
+- github.com/polymorfa/libsignal-protocol-go — GPL-3.0. This is why
+  distributed binaries of this project are GPL-3.0-or-later.
+- GTK4, libadwaita and GStreamer — LGPL (system libraries, dynamically
+  linked; not bundled with this source tree).

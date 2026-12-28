@@ -1,12 +1,33 @@
-# Negeer de build map
+# Build output
 build/
 bin/
+core/wacore
+wacore
+linapp-ws
 
-# Negeer tijdelijke editor bestanden
+# Local toolchain (downloaded Go etc.)
+.toolchain/
+
+# Runtime data — never commit a session, database or media.
+# (The app keeps these in ~/.local/share/linapp-ws/, but ignore them
+# here too in case it is ever run from the repo directory.)
+session/
+cache/
+media/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Screenshots and local test artifacts
+screenshots/
+*.png.bak
+
+# Editor / OS files
 *.swp
 *~
 .vscode/
 .idea/
-
-# Maar we negeren NOOIT de source code!
-!src/
+.DS_Store
